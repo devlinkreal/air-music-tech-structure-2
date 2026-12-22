@@ -62,3 +62,4 @@ Build a small patch out of your own samples first, even a four-zone one, before 
 Air Music Tech Structure 2 is a product of Air Music Tech. All trademarks belong to their respective owners. This page is an independent write-up and is not affiliated with or endorsed by Air Music Tech.
 
 <!-- m:54222e27bb -->
+
